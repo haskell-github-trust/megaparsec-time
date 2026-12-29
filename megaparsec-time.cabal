@@ -41,7 +41,7 @@ library
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
   build-depends:
       base >=4.7 && <5
-    , megaparsec >=9.0 && <10
+    , megaparsec >=9.0 && <10.1
     , megaparsec-utils >=0.2 && <1
     , parser-combinators >=1.0 && <2
     , time >=1.10 && <2
@@ -62,7 +62,7 @@ test-suite megaparsec-time-test
     , base >=4.7 && <5
     , bytestring
     , hspec
-    , megaparsec >=9.0 && <10
+    , megaparsec >=9.0 && <10.1
     , megaparsec-time
     , megaparsec-utils >=0.2 && <1
     , parser-combinators >=1.0 && <2
